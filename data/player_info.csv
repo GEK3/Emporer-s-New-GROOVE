@@ -363,7 +363,7 @@ batter,Name,Pos,Team
 605170,Victor Caratini,C,MIN
 702176,Alan Roden,RF,MIN
 596117,Garrett Stubbs,C,PHI
-545121,Ildemaro Vargas,2B,AZ
+545121,Ildemaro Vargas,1B,AZ
 672515,Gabriel Moreno,C,AZ
 678545,Osleivis Basabe,2B,SF
 668800,Andrew Knizner,C,SF
@@ -383,7 +383,7 @@ batter,Name,Pos,Team
 682626,Francisco Alvarez,C,NYM
 660688,Keibert Ruiz,C,WSH
 691002,Yohandy Morales,1B,WSH
-643396,Isiah Kiner-Falefa,SS,BOS
+643396,Isiah Kiner-Falefa,2B,BOS
 681508,Mickey Gasper,DH,BOS
 691728,Zac Veen,LF,COL
 691788,Joe Mack,C,MIA
@@ -416,7 +416,7 @@ batter,Name,Pos,Team
 690924,Braxton Fulford,C,COL
 814439,Ryan Waldschmidt,CF,AZ
 679845,Nick Loftin,3B,KC
-650333,Luis Arraez,2B,PHI
+650333,Luis Arraez,1B,PHI
 703492,Nick Morabito,LF,NYM
 675961,Alika Williams,SS,ATH
 667472,Dane Myers,CF,CIN
@@ -619,7 +619,7 @@ batter,Name,Pos,Team
 686554,Oliver Dunn,3B,TB
 592206,Nick Castellanos,RF,SD
 664059,Sam Haggerty,LF,TEX
-657656,Ramón Laureano,LF,SD
+657656,Ramón Laureano,OF,SD
 664056,Harrison Bader,CF,SF
 663967,César Salazar,C,HOU
 808975,Hyeseong Kim,SS,LAD
