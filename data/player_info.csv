@@ -404,7 +404,7 @@ batter,Name,Pos,Team
 683002,Gunnar Henderson,SS,BAL
 624413,Pete Alonso,1B,BAL
 677956,Rece Hinds,RF,BAL
-665750,Leody Taveras,CF,BAL
+665750,Leody Taveras,OF,BAL
 676480,José Barrero,SS,BAL
 650968,Yohel Pozo,C,BAL
 518595,Travis d'Arnaud,C,LAA
@@ -455,7 +455,7 @@ batter,Name,Pos,Team
 605353,Vimael Machín,SS,COL
 663616,Trevor Larnach,LF,MIN
 592626,Joc Pederson,DH,TEX
-645302,Victor Robles,RF,SEA
+645302,Victor Robles,OF,SEA
 665561,Rafael Marchán,C,PHI
 678011,Anthony Seigler,2B,BOS
 683357,Owen Caissie,RF,MIA
@@ -481,7 +481,7 @@ batter,Name,Pos,Team
 690022,Ryan Ritter,SS,COL
 650489,Willi Castro,2B,COL
 665506,Cristian Pache,OF,NYM
-677870,Leo Jiménez,3B,MIA
+677870,Leo Jiménez,SS,MIA
 671155,Ivan Johnson,2B,CIN
 666163,Ben Rortvedt,C,LAD
 677950,Alek Thomas,CF,LAD
@@ -614,7 +614,7 @@ batter,Name,Pos,Team
 673995,Davis Wendzel,3B,PIT
 667670,Brent Rooker,DH,ATH
 807747,Rikuu Nishida,RF,CWS
-672642,Steward Berroa,RF,PHI
+672642,Steward Berroa,OF,PHI
 663584,Hayden Senger,C,NYM
 686554,Oliver Dunn,3B,TB
 592206,Nick Castellanos,RF,SD
@@ -641,7 +641,7 @@ batter,Name,Pos,Team
 666464,Jerar Encarnacion,RF,SF
 664238,Dylan Moore,CF,PHI
 669717,Will Wilson,3B,SEA
-671655,George Valera,LF,CLE
+671655,George Valera,OF,CLE
 650391,Eloy Jiménez,DH,TOR
 695020,Tanner Murray,LF,CWS
 624512,Reese McGuire,C,CWS
@@ -721,7 +721,7 @@ batter,Name,Pos,Team
 823807,Kane Kepley,OF,CHC
 690992,Ed Howard,SS,CHC
 815824,Josiah Hartshorn,1B,CHC
-668752,Duke Ellis,CF,NYY
+668752,Duke Ellis,OF,NYY
 807083,Nathan Flewelling,C,TB
 804911,Brendan Summerhill,OF,TB
 806967,Brailer Guerrero,OF,TB
