@@ -803,7 +803,7 @@ batter,Name,Pos,Team
 824615,Connor Hujsak,OF,TB
 800357,Ricardo Gonzalez,3B,TB
 808267,Jose Monzon,3B,TB
-677342,Brock Jones,OF,TB
+677342,Brock Jones,CF,TB
 808273,Alfonzo Martinez,OF,TB
 691183,Kevin Made,SS,WSH
 690961,Enrique Bradfield Jr.,CF,BAL
@@ -954,7 +954,7 @@ batter,Name,Pos,Team
 681377,Josh Hood,SS,SEA
 676053,Casey Opitz,C,CHC
 801561,Matt Halbach,3B,CHC
-701496,Ben Cowles,3B,CHC
+701496,Ben Cowles,SS,CHC
 680911,Owen Miller,2B,CHC
 675085,Jonathon Long,3B,CHC
 690988,Austin Hendrick,OF,CIN
@@ -989,7 +989,7 @@ batter,Name,Pos,Team
 669200,Mason McCoy,2B,SD
 677578,Carlos Rodríguez,RF,SD
 680862,Willie MacIver,C,TEX
-694815,Jack Hurley,OF,AZ
+694815,Jack Hurley,CF,AZ
 676070,Jacob Amaya,SS,AZ
 640458,Óscar Mercado,RF,AZ
 680118,Dairon Blanco,CF,TEX
@@ -1018,7 +1018,7 @@ batter,Name,Pos,Team
 696281,Wyatt Young,SS,NYM
 814514,AJ Salgado,3B,NYM
 809860,Mason Lytle,OF,HOU
-696264,Tyler Whitaker,OF,HOU
+696264,Tyler Whitaker,RF,HOU
 699305,Diego Mosquera,SS,NYM
 811718,Josh Wakefield,OF,HOU
 663445,James Nelson,3B,HOU
@@ -1066,7 +1066,7 @@ batter,Name,Pos,Team
 814131,Derik Alcantara,OF,CHC
 827759,Daniel Bucciero,3B,ATH
 829052,Breyson Guedez,OF,ATH
-671748,Casey Yamauchi,2B,ATH
+671748,Casey Yamauchi,SS,ATH
 802474,Cameron Leary,OF,ATH
 815121,Alexey Lumpuy,OF,CHC
 813666,Ariel Armas,C,CHC
